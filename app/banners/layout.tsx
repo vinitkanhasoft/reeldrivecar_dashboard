@@ -23,4 +23,4 @@ export default function BannersLayout({ children }: BannersLayoutProps) {
       </SidebarInset>
     </SidebarProvider>
   )
-}
+} 
